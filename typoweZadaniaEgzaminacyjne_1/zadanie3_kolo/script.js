@@ -20,6 +20,9 @@ wyslij.addEventListener("click", function(e){
     if((telefon.value).trim().length != 9) {
         blady += "Telefon musi mieć 9 cyfr.\n"
     }
+    if(isNaN(Number(telefon.value))) {
+        blady += "Nr telefonu składa się tylko z cyfr.\n"
+    }
     nrtelefonu = (telefon.value).trim()
     if(zgoda.checked == false) {
         blady += "Zaznacz zgodę."
